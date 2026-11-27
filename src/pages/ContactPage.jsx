@@ -1,0 +1,3 @@
+import ContactForm from '../components/ContactForm'
+import Seo from '../components/Seo'
+export default function ContactPage() { return <><Seo title="Contact InfoTak Solutions | Start a Conversation" description="Contact InfoTak Solutions in Chennai about software, mobile applications, IT consulting and connected systems." /><main className="inner-page contact-page"><section className="inner-hero"><div className="container"><span className="eyebrow">CONTACT INFOTAK SOLUTIONS</span><h1>Good work starts with <em>a good conversation.</em></h1><p>Share the challenge, the idea or the system you want to connect.</p></div></section><section className="section-pad"><div className="container"><ContactForm /></div></section></main></> }

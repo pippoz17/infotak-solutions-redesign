@@ -1,0 +1,9 @@
+import { ArrowUpRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import SectionHeading from '../components/SectionHeading'
+import SolutionCard from '../components/SolutionCard'
+import { solutions } from '../data/solutions'
+import Seo from '../components/Seo'
+export default function SolutionsPage() {
+  return <><Seo title="Technology Solutions | InfoTak Solutions" description="Explore seven solution areas in the InfoTak Solutions website redesign, with individual service pages and illustrative previews." /><main className="inner-page"><section className="inner-hero"><div className="container"><span className="eyebrow">THE SOLUTION PORTFOLIO</span><h1>One connected view of <em>seven solution areas.</em></h1><p>Explore the individual concepts, features and illustrative software previews in this redesigned portfolio.</p><div className="inner-hero-meta"><span>07 SOLUTION AREAS</span><span>ONE CONNECTED ECOSYSTEM</span></div></div></section><section className="section-pad"><div className="container"><SectionHeading eyebrow="EXPLORE BY NEED" title="Find the right place to start." copy="Each area has its own dedicated page, with an explanation, feature overview and illustrative product experience." /><div className="solution-grid solution-grid-page">{solutions.map((item, index) => <SolutionCard item={item} index={index} key={item.slug} />)}</div></div></section><section className="inner-cta"><div className="container"><div><span className="eyebrow">HAVE A PROJECT IN MIND?</span><h2>Let’s find the right direction.</h2></div><Link to="/#contact" className="button button-primary">Start a conversation <ArrowUpRight size={16} /></Link></div></section></main></>
+}

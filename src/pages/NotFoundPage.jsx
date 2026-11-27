@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom'
+import { ArrowLeft, ArrowUpRight } from 'lucide-react'
+import Seo from '../components/Seo'
+export default function NotFoundPage() { return <><Seo title="Page Not Found | InfoTak Solutions" description="The requested InfoTak Solutions page could not be found." /><main className="inner-page not-found"><div className="container"><span className="eyebrow">404 / PAGE NOT FOUND</span><h1>Looks like this route <em>lost its connection.</em></h1><p>The page may have moved or the address may be incorrect.</p><Link className="button button-primary" to="/">Return home <ArrowLeft size={16} /></Link><Link className="text-link" to="/solutions">Explore solutions <ArrowUpRight size={16} /></Link></div></main></> }
